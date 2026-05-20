@@ -29,7 +29,7 @@ modern-dashboard/
 
 ## Live Demo
 
-https://astra-datalabs.github.io/modern-dashboard/
+https://astra-datalabs.github.io/dashboard-ui/
 
 ## Author
 
